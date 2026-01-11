@@ -1,0 +1,412 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\venkat.korada\\Github\\Tele_MANAS\\Telemans_Automation\\playwright.config.js",
+    "rootDir": "C:/Users/venkat.korada/Github/Tele_MANAS/Telemans_Automation",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "playwright-html-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports-json/TeleManas_Sanity_08-01-26_15-48-54.json"
+        }
+      ],
+      [
+        "C:\\Users\\venkat.korada\\Github\\Tele_MANAS\\Telemans_Automation\\node_modules\\ortoni-report\\dist\\ortoni-report.js",
+        {
+          "outputFolder": "ortoni-report",
+          "filename": "TeleManas_Sanity_08-01-26_15-48-54.html",
+          "open": "never",
+          "shardMode": true,
+          "projectName": "TeleMANAS Suite Execution",
+          "authorName": "Tele_Manas Team",
+          "testType": "Combined Counselor & MHP Automation",
+          "meta": {
+            "project": "TeleMANAS Playwright Automation",
+            "description": "Counselor & MHP Flow Sanity Execution",
+            "executed": "8/1/2026, 3:48:54 pm"
+          },
+          "testHistory": {
+            "enabled": true,
+            "storageDir": "ortoni-report",
+            "dbFileName": "ortoni-history.db"
+          }
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/venkat.korada/Github/Tele_MANAS/Telemans_Automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Counsellor Flow",
+        "name": "Counsellor Flow",
+        "testDir": "C:/Users/venkat.korada/Github/Tele_MANAS/Telemans_Automation/tests/Counsellor_flow",
+        "testIgnore": [],
+        "testMatch": [
+          "*.spec.js"
+        ],
+        "timeout": 300000
+      },
+      {
+        "outputDir": "C:/Users/venkat.korada/Github/Tele_MANAS/Telemans_Automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "MHP Flow",
+        "name": "MHP Flow",
+        "testDir": "C:/Users/venkat.korada/Github/Tele_MANAS/Telemans_Automation/tests/MHP_flow",
+        "testIgnore": [],
+        "testMatch": [
+          "*.spec.js"
+        ],
+        "timeout": 300000
+      }
+    ],
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "3way",
+    "version": "1.57.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "tests\\Counsellor_flow\\Coun_CallClassification_Emergency.spec.js",
+      "file": "tests/Counsellor_flow/Coun_CallClassification_Emergency.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "@Sanity Counsellor Call Classification - Emergency Flow",
+          "ok": true,
+          "tags": [
+            "Sanity"
+          ],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "Counsellor Flow",
+              "projectName": "Counsellor Flow",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 64508,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "Login successful\n"
+                    },
+                    {
+                      "text": "Extracting iframe source URL\n"
+                    },
+                    {
+                      "text": "Iframe src extracted: https://telemanas-preprod.iiitb.ac.in/telemanas_ivrv3NEW/#/kb-page?userId=ib.counsellor&userName=Counsellor%20for%20Automation&sessionId=d166-692cedeb-ses-ib.counsellor-VLc7WHsgz7yXjJ0DfnK8uIVSazEyd3Ah9Cr8bVAaro2Mdy6mic8GscpjRg569tnScbww4jPNxtdQOVd1FLoR3Q1xLY8QR6rShhv5zLc3ofqa9DAjckRE-3062&userType=Executive&campaignId=35&crmSessionId=famlivwvpthkrfjjezbm&instanceId=instance_299287&session-id=d166-692cedeb-ses-ib.counsellor-VLc7WHsgz7yXjJ0DfnK8uIVSazEyd3Ah9Cr8bVAaro2Mdy6mic8GscpjRg569tnScbww4jPNxtdQOVd1FLoR3Q1xLY8QR6rShhv5zLc3ofqa9DAjckRE-3062&locale=en&origin=https://iiituat.ameyo.net:8443&iframeId=iframe_678164\n"
+                    },
+                    {
+                      "text": "Opening new tab for CRM Automation\n"
+                    },
+                    {
+                      "text": "CRM Automation page loaded\n"
+                    },
+                    {
+                      "text": "Starting call with phone number: 7965083072\n"
+                    },
+                    {
+                      "text": "Checking for prank popup...\n"
+                    },
+                    {
+                      "text": "Counselor prank popup detected - clicking proceed\n"
+                    },
+                    {
+                      "text": "Counselor prank popup handled successfully\n"
+                    },
+                    {
+                      "text": "Call started successfully\n"
+                    },
+                    {
+                      "text": "Creating new caller profile\n"
+                    },
+                    {
+                      "text": "Selected calling as Self\n"
+                    },
+                    {
+                      "text": "Filling caller details: CounsellorCaller\n"
+                    },
+                    {
+                      "text": "Caller details filled successfully\n"
+                    },
+                    {
+                      "text": "Saving caller profile\n"
+                    },
+                    {
+                      "text": "Caller profile saved\n"
+                    },
+                    {
+                      "text": "Closing caller profile\n"
+                    },
+                    {
+                      "text": "Caller profile closed\n"
+                    },
+                    {
+                      "text": "Selecting 2 complaints\n"
+                    },
+                    {
+                      "text": "Selecting complaint: Violence/Aggression towards others\n"
+                    },
+                    {
+                      "text": "Complaint selected: Violence/Aggression towards others\n"
+                    },
+                    {
+                      "text": "Selecting complaint: Current thoughts, plan or act of self-harm/ suicide\n"
+                    },
+                    {
+                      "text": "Complaint selected: Current thoughts, plan or act of self-harm/ suicide\n"
+                    },
+                    {
+                      "text": "All complaints selected\n"
+                    },
+                    {
+                      "text": "Selecting call classification: Emergency\n"
+                    },
+                    {
+                      "text": "Call classification set to: Emergency\n"
+                    },
+                    {
+                      "text": "Filling complaints and interventions\n"
+                    },
+                    {
+                      "text": "Complaints and interventions filled\n"
+                    },
+                    {
+                      "text": "Saving case details\n"
+                    },
+                    {
+                      "text": "Clicked OK on confirmation dialog (iframe)\n"
+                    },
+                    {
+                      "text": "Case details saved, moved to Call Details section\n"
+                    },
+                    {
+                      "text": "Setting call successful to: Yes\n"
+                    },
+                    {
+                      "text": "Call successful status set\n"
+                    },
+                    {
+                      "text": "Setting trail call to: Yes\n"
+                    },
+                    {
+                      "text": "Trail call status set\n"
+                    },
+                    {
+                      "text": "Moving to Referral section\n"
+                    },
+                    {
+                      "text": "Extracting Telemanas ID from Call Details page\n"
+                    },
+                    {
+                      "text": "Telemanas ID:  989693547560 \n"
+                    },
+                    {
+                      "text": "Filling referral info: Other\n"
+                    },
+                    {
+                      "text": "Referral information filled\n"
+                    },
+                    {
+                      "text": "Clicking Next button from Referral section\n"
+                    },
+                    {
+                      "text": "Moved to Callback section\n"
+                    },
+                    {
+                      "text": "Selecting trail callback\n"
+                    },
+                    {
+                      "text": "Trail callback selected\n"
+                    },
+                    {
+                      "text": "Selecting consent\n"
+                    },
+                    {
+                      "text": "Consent given\n"
+                    },
+                    {
+                      "text": "Selecting random date and time\n"
+                    },
+                    {
+                      "text": "Date and time selected\n"
+                    },
+                    {
+                      "text": "Filling callback reason: testing callback\n"
+                    },
+                    {
+                      "text": "Callback reason filled\n"
+                    },
+                    {
+                      "text": "Scheduling callback\n"
+                    },
+                    {
+                      "text": "Callback scheduled and moved to next section\n"
+                    },
+                    {
+                      "text": "Selecting source of information: Others\n"
+                    },
+                    {
+                      "text": "Source of information selected\n"
+                    },
+                    {
+                      "text": "Filling MERIT section\n"
+                    },
+                    {
+                      "text": "MERIT section filled\n"
+                    },
+                    {
+                      "text": "Saving and submitting form for regular call\n"
+                    },
+                    {
+                      "text": "Confirmed save and close\n"
+                    },
+                    {
+                      "text": "Form saved and submitted for regular call\n"
+                    },
+                    {
+                      "text": "Disconnecting call\n"
+                    },
+                    {
+                      "text": "Call disconnected\n"
+                    },
+                    {
+                      "text": "Navigating to call history\n"
+                    },
+                    {
+                      "text": "Call history page loaded\n"
+                    },
+                    {
+                      "text": "Refreshing call history - no action needed, data is current\n"
+                    },
+                    {
+                      "text": "Opening latest call record\n"
+                    },
+                    {
+                      "text": "Latest call record dialog opened\n"
+                    },
+                    {
+                      "text": "Validating Telemanas ID: 989693547560\n"
+                    },
+                    {
+                      "text": "Expected: 989693547560, Found: 989693547560\n"
+                    },
+                    {
+                      "text": "Telemanas ID validation: PASSED\n"
+                    },
+                    {
+                      "text": "Validating call classification: Emergency\n"
+                    },
+                    {
+                      "text": "Expected: Emergency, Found: Emergency\n"
+                    },
+                    {
+                      "text": "Call Classification validation: PASSED\n"
+                    },
+                    {
+                      "text": "Extracting Call ID\n"
+                    },
+                    {
+                      "text": "Call ID extracted: d314-624248-vce-2c515abf-80f\n"
+                    },
+                    {
+                      "text": "============================================================\n"
+                    },
+                    {
+                      "text": "EMERGENCY CLASSIFICATION TEST COMPLETED SUCCESSFULLY\n"
+                    },
+                    {
+                      "text": "Telemanas ID: 989693547560\n"
+                    },
+                    {
+                      "text": "Call ID: d314-624248-vce-2c515abf-80f\n"
+                    },
+                    {
+                      "text": "Call Classification: Emergency\n"
+                    },
+                    {
+                      "text": "Caller Name: CounsellorCaller\n"
+                    },
+                    {
+                      "text": "Emergency Complaints: Violence/Aggression towards others, Current thoughts, plan or act of self-harm/ suicide\n"
+                    },
+                    {
+                      "text": "============================================================\n"
+                    },
+                    {
+                      "text": "Logging out from Ameyo application\n"
+                    },
+                    {
+                      "text": "Logout successful\n"
+                    },
+                    {
+                      "text": "Successfully logged out from Ameyo application\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-08T10:20:55.836Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "275d5c994058dd485fcb-a467d26dadbbe01bf599",
+          "file": "tests/Counsellor_flow/Coun_CallClassification_Emergency.spec.js",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-01-08T10:20:52.327Z",
+    "duration": 69620.05799999999,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

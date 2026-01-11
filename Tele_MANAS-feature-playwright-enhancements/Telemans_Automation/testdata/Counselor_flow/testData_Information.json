@@ -1,0 +1,39 @@
+{
+  "campaign": {
+    "name": "Karnataka"
+  },
+  "phoneNumber": "7965083072",
+  "callerProfile": {
+    "callingAs": "self",
+    "name": "counsellorCaller",
+    "age": "30",
+    "gender": "Male",
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "city": "Guntur",
+    "ruralUrban": "Rural"
+  },
+  "complaints": {
+    "complaint1": "Financial related stress",
+    "complaint2": "Exam related / study related stress"
+  },
+  "callClassification": "Information",
+  "complaintsText": "test",
+  "callDetails": {
+    "callSuccessful": "Yes",
+    "trailCall": "Yes"
+  },
+  "referralInfo": {
+    "type": "Other",
+    "details": "test"
+  },
+  "callback": {
+    "type": "trail callback",
+    "consent": true,
+    "date": "2025-12-15",
+    "time": "14:30",
+    "reason": "testing callback"
+  },
+  "sourceOfInformation": "Others"
+
+}

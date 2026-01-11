@@ -1,0 +1,38 @@
+{
+  "campaign": {
+    "name": "Karnataka"
+  },
+  "phoneNumber": "7965083072",
+  "callerProfile": {
+    "callingAs": "self",
+    "name": "CounsellorCaller",
+    "age": "30",
+    "gender": "Male",
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "city": "Guntur",
+    "ruralUrban": "Rural"
+  },
+  "complaints": {
+    "complaint1": "Violence/Aggression towards others",
+    "complaint2": "Current thoughts, plan or act of self-harm/ suicide"
+  },
+  "callClassification": "Emergency",
+  "complaintsText": "test",
+  "callDetails": {
+    "callSuccessful": "Yes",
+    "trailCall": "Yes"
+  },
+  "referralInfo": {
+    "type": "Other",
+    "details": "test"
+  },
+  "callback": {
+    "type": "trail callback",
+    "consent": true,
+    "date": "2025-12-15",
+    "time": "14:30",
+    "reason": "testing callback"
+  },
+  "sourceOfInformation": "Others"
+}

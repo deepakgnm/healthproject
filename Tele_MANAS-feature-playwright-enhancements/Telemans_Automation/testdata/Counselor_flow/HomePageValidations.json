@@ -1,0 +1,51 @@
+{
+    "campaign": {
+        "name": "Karnataka",
+        "type": "Voice Campaign"
+    },
+    "expectedElements": {
+        "homepage": {
+            "welcomeMessage": "Good Morning",
+            "changePasswordButton": "Change Password",
+            "joinSupportLink": "Join Support Meeting",
+            "callHistorySection": "Call History",
+            "callbacksSection": "Callbacks",
+            "phoneDialer": "Enter 10 digit phone number"
+        },
+        "callHistory": {
+            "pageHeading": "Call History",
+            "searchInput": "Search",
+            "dateRanges": ["From Date", "To Date"],
+            "searchButton": "Search",
+            "dataTable": true,
+            "pagination": true
+        },
+        "callTypes": [
+            "Routine",
+            "Emergency", 
+            "Prank",
+            "Information"
+        ]
+    },
+    "validation": {
+        "iframeLoadTimeout": 10000,
+        "elementVisibilityTimeout": 5000,
+        "navigationTimeout": 3000
+    },
+    "userInterface": {
+        "resourceLinks": [
+            "Frequently Asked Questions",
+            "Tele MANAS User Software Guidelines", 
+            "Counselling Training Video (English)",
+            "Counselling Training Video (Hindi)",
+            "Tele MANAS Website",
+            "Course content for Tele MANAS Counsellors",
+            "Point of Care Guide for Tele MANAS Counsellors"
+        ],
+        "supportInfo": {
+            "timings": "9:30 AM to 6:30 PM Monday to Friday",
+            "alternateNumber": "91486 60072",
+            "zoomMeeting": "https://zoom.us/j/97576606079"
+        }
+    }
+}

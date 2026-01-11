@@ -1,0 +1,57 @@
+1. Navigate to the url https://iiituat.ameyo.net:8443/app/
+2. fill username and password fields:
+  "UserId": "ib.mhp",
+  "Password": "Test@1212",
+3. click login button
+4. wait for some 20 seconds to load the domcontent
+5. use inspect and find this frame 'class="iframe-button-app"' and get this frames scr 
+6. next open new tab and navigate to this Url "https://test.telemanas.in/crm-automation/" and paste the Url there and type the phone no.:7965083072 and click start call.
+7. after that we have caller details page opened, click create new caller profile, put calling as "self" and fill the deatils 
+  "Name": "MhpCaller",
+  "Age": "30",
+  "Gender": "Male",
+  "state": "Andhra Pradesh",
+  "District": "Guntur",
+  "City" : "Guntur",
+  "Rural/Urban":"Rural",
+
+8.  after that put call classification as Routine and click save
+9. on the left side we have the caller details of the caller validate those with the details we filled and validate telemanasid
+10. below we have initiate call click it and click constent and validate that "Yes, Share Link" is enabled or not
+11. and click "No, Cancel" to close in
+12. now on the right side we have "Chief Complaints" below fill these details
+        complaint: "Reduced interest in pursuing activities that were previously pleasurable" , onset:"abrupt", duration: "1", select:"Days"
+        complaint: "Sadness of mood", onset:"acute", duration: "2", select:"weeks"
+        complaint: "Unresponsiveness", onset:"sub-acute", duration: "3", select:"months"
+        complaint: "Current thoughts, plan or act of self-harm/ suicide", onset:"insidious", duration: "4", select:"years"
+13. now down we have History click it and fill these
+        History of Presenting Complaints: "History of Presenting Complaints"
+        Significant Past History:"Significant Past History"
+        Family History :"Family History"
+        Personal History :"Personal History" 
+14  Treatment History
+        name :"Sertraline", Dosage:"50", duration:"1", Select:"days", freq:"1-1-1", remarks:"after food"
+        General remarks regarding current/past treatment:"General remarks regarding current/past treatment"
+15 MSE Findings :"MSE Findings"
+
+16 click save&proceed
+
+17 now we have Clinical Impression
+        under there we need to fill some details
+        Type of Diagnosis :"Diagnosis", Clinical Impression: "Dementia due to psychoactive substances including medications" and also validate if this ICD 11 Code:"6D84" present or not
+        Type of Diagnosis :"Differential Diagnosis", Clinical Impression: "Secondary psychotic syndrome, with delusions" and also validate if this ICD 11 Code:"6E61.1" present or not
+        Type of Diagnosis :"Provisional Diagnosis", Clinical Impression: "test Impression" and also validate if this ICD 11 Code is blank (like ICD 11 Code is present) present or not
+18. click Plan of Management and fill the details
+            Psychological/Psychosocial Interventions:"Psychological/Psychosocial Interventions"
+            Special Instructions:"Special Instructions"
+    and click save
+19. next call details will open put call successful as yes and trail call as yes
+20. Enter Referral info click other and fill test
+
+21. Select Callback details click trail callback and click consent and fill  random date and time and for Further suggestions for counsellors/MHPs for follow up call * as testing callbACK and schedule and click next
+
+22. now click preview and validate all the details we filled and click save&close
+23. and click disconnect from the appliction
+24. next switch to the other tab and refresh call history and open it
+25. from the call history page validate the telemanas id and call classification and caller details
+26. click caller details and get the call ID and store it

@@ -1,0 +1,9 @@
+1. Navigate to the url https://iiituat.ameyo.net:8443/app/
+2. fill username and password fields:
+  "UserId": "ib.mhp",
+  "Password": "Test@1212",
+3. click login button
+4. wait for some 20 seconds and to load the domcontent
+5. click call history refresh button and open it
+6. from the call history open first row anf  validate the telemanas id and call classification and caller details 
+7. click caller details and get the call ID and store it

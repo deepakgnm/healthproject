@@ -1,0 +1,40 @@
+1. Navigate to the url https://iiituat.ameyo.net:8443/app/
+2. fill username and password fields:
+  "UserId": "ib.harish",
+  "Password": "Harish@123",
+3. click login button
+4. click select voice campaign
+5. select Test_TMC_IIITB and click next
+6. wait for some 20 seconds and to load the domcontent
+7. use inspect and find this frame 'class="iframe-button-app"' and get this frames scr 
+8. next open new tab and navigate to this Url "https://test.telemanas.in/crm-automation/" and paste the Url there and type the phone no.:7965083072 and click start call.
+9. after that we have caller details page opened, click create new caller profile, put calling as "On Behalf" and fill the deatils 
+  "callerName":"Ramesh",
+  "Working at":some randomlocation
+  "type of HWC":"psychiatrist"
+  "Name": "Suresh",
+  "Age": "30",
+  "Gender": "Male",
+  "state": "Andhra Pradesh",
+  "District": "Guntur",
+  "City" : "Guntur",
+  "Rural/Urban":"Rural",
+  and save, close the caller profile window.
+
+10. select complaints:
+    "complaint1":"Low energy/Fatigue",
+    "complaint2":"Reduced interest in pursuing activities that were previously pleasurable"
+
+
+11. after that fill call classification as Routine and put complaint as test  and put it in var, click save
+12  next call details call successful as yes and trail call as yes, get telemanas id and click next
+13. Enter Referral info click other and fill test
+
+14. Select Callback details click trail callback and click consent and random dates and time and reason as testing callbACK and schedule and click next
+15 Select Source of Information as others and put test
+16. Fill Merits section tick some options
+17. Click Save / Submit
+18. and click disconnect from the appliction
+19. next switch to the other tab and refresh call history and open it
+20. from the call history page validate the telemanas id and call classification
+21. click caller details and get the call ID and store it

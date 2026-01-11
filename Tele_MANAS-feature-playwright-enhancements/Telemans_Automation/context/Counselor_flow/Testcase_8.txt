@@ -1,0 +1,15 @@
+Change password
+
+1. Navigate to the url https://iiituat.ameyo.net:8443/app/
+2. fill username and password fields:
+  "UserId": "ib.harish",
+  "Password": "Harish@123",
+3. click login button
+4. click select voice campaign
+5. select Karnataka and click next
+6. homepage will open 
+7. click change password
+8. fill old password and new password as same "Harish@123".
+9. after clicking save you get this message "PASSWORD HAS BEEN CHANGED SUCCESSFULLY? undefined" validate it 
+10.logout 
+11 again login into the account to see if the password works and validate it was loggedin

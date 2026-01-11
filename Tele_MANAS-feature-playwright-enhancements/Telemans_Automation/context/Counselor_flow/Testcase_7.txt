@@ -1,0 +1,12 @@
+Counselor_flow
+
+1. Navigate to the url https://iiituat.ameyo.net:8443/app/
+2. fill username and password fields:
+  "UserId": "ib.harish",
+  "Password": "Harish@123",
+3. click login button
+4. click select voice campaign
+5. select Karnataka and click next
+6. homepage will open and now validate if the elements in the iframe are visible or not (like links, buttons, texts) 
+7. any write comments for each validation
+8. logout

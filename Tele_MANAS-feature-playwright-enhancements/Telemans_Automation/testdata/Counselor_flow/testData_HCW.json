@@ -1,0 +1,41 @@
+{
+  "campaign": {
+    "name": "Test_TMC_IIITB"
+  },
+  "phoneNumber": "7965083072",
+  "callerProfile": {
+    "callingAs": "Health Care Worker",
+    "callerName":"HCW",
+    "workingAt":"Bengaluru",
+    "typeOfHCW":"Psychiatrist",
+    "name": "CounsellorCaller",
+    "age": "30",
+    "gender": "Male",
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "city": "Guntur",
+    "ruralUrban": "Rural"
+  },
+  "complaints": {
+    "complaint1": "Getting flashbacks/nightmares regarding a traumatic incident",
+    "complaint2": "Reduced interest in pursuing activities that were previously pleasurable"
+  },
+  "callClassification": "Routine",
+  "complaintsText": "test",
+  "callDetails": {
+    "callSuccessful": "Yes",
+    "trailCall": "Yes"
+  },
+  "referralInfo": {
+    "type": "Other",
+    "details": "test"
+  },
+  "callback": {
+    "type": "trail callback",
+    "consent": true,
+    "date": "2025-12-15",
+    "time": "14:30",
+    "reason": "testing callback"
+  },
+  "sourceOfInformation": "Others"
+}
